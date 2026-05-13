@@ -1,0 +1,16 @@
+.suggestion-item {
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 17px;
+}
+
+.suggestion-item:hover,
+.suggestion-item.active {
+  background: #eff6ff;
+}
+
+.highlight {
+  font-weight: bold;
+  color: #2563eb;
+}
